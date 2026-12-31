@@ -1,0 +1,2 @@
+experiment: open PR from DEFAULT branch (commit detail PR display verification)
+created 2026-12-31
